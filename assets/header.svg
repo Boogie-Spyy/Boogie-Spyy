@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Field notes</title><desc id="desc">A textured forest-green composition with botanical line art, an evidence tag, gold details, wine accents and a small ginger cat.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#203D30"/><stop offset="1" stop-color="#182D25"/></linearGradient>
+  <pattern id="grain" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="4" cy="8" r="1" fill="#F0EBDD" opacity=".12"/><circle cx="26" cy="25" r=".8" fill="#B99A61" opacity=".18"/></pattern>
+</defs>
+<rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grain)"/>
+<path d="M0 280 Q120 250 235 300 T470 285" fill="none" stroke="#74764A" stroke-width="2" opacity=".7"/>
+<g fill="none" stroke="#A8B39A" stroke-width="1.4" opacity=".65">
+ <path d="M80 330 Q130 220 180 55 M120 240 Q70 210 54 165 Q112 174 120 240 M143 194 Q198 167 215 119 Q158 137 143 194 M165 125 Q126 92 130 57 Q169 77 165 125"/>
+ <path d="M1040 350 Q1010 235 950 95 M1000 245 Q1058 211 1062 164 Q1010 180 1000 245 M977 177 Q924 148 920 104 Q968 123 977 177"/>
+</g>
+<g stroke="#B99A61" fill="none" opacity=".85"><path d="M0 42 H340 M860 42 H1200 M340 42 v20 M860 42 v20" stroke-width="1"/><circle cx="340" cy="42" r="4"/><circle cx="860" cy="42" r="4"/><path d="M760 82 h130 v150 h-130z" stroke-dasharray="4 5"/></g>
+<path d="M915 250 L1065 250 L1080 275 L1080 335 L930 335 L915 320Z" fill="#F0EBDD" opacity=".92"/>
+<circle cx="1040" cy="270" r="9" fill="none" stroke="#B99A61" stroke-width="3"/>
+<path d="M945 302 h100 M945 314 h76" stroke="#74764A" stroke-width="2" opacity=".7"/>
+<path d="M1110 0 h90 v95 q-40 -25 -90 0Z" fill="#612F3D" opacity=".8"/>
+<g transform="translate(1080 260)">
+ <path d="M25 54 Q4 38 13 18 Q17 7 27 5 L22 -8 L39 1 Q52 -5 64 3 L77 -7 L75 12 Q86 31 71 50Z" fill="#C87943"/>
+ <path d="M68 46 Q103 49 91 20" fill="none" stroke="#C87943" stroke-width="8" stroke-linecap="round"/>
+ <path d="M31 18 l5 2 M57 18 l5 2" stroke="#203D30" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g fill="#B99A61"><circle cx="700" cy="280" r="2"/><circle cx="725" cy="295" r="1.5"/><circle cx="680" cy="310" r="1.2"/></g>
+<path d="M480 0 V360" stroke="#B99A61" opacity=".18"/>
+</svg>
