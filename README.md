@@ -1,17 +1,17 @@
 <div align="center">
   <img src="assets/loaf-cat.svg" width="170" alt="A little animated orange cat" />
-  <h1>hey, i'm ayesha.</h1>
-  <p><b>cybersecurity student · future digital forensics investigator · professional cat appreciator</b></p>
+  <h1>Hey, I'm Ayesha.</h1>
+  <p><b>Cybersecurity Student · DFIR In Progress · Cat's Unpaid IT Support</b></p>
   <p>
-    <a href="https://github.com/Boogie-Spyy?tab=repositories">the things i'm building</a>
+    <a href="https://github.com/Boogie-Spyy?tab=repositories">Things I'm Building</a>
     &nbsp;✦&nbsp;
-    <a href="https://github.com/Boogie-Spyy/Boogie-Spyy/tree/main/game">play the tiny cat game</a>
+    <a href="https://github.com/Boogie-Spyy/Boogie-Spyy/tree/main/game">Play The Cat Game</a>
   </p>
 </div>
 
 ---
 
-## a little about me
+## A Little About Me
 
 I'm in my final year of a **BS in Cybersecurity at Air University**. Right now, I'm learning by taking systems apart (carefully), building small security projects, testing how applications fail, and figuring out how digital evidence can tell us what happened.
 
@@ -19,7 +19,7 @@ I'm drawn to the investigative side of technology: digital forensics, incident r
 
 Outside the technical side: cats are non-negotiable. I like Marvel, spy and detective stories, clever world-building, and things with a strong visual identity. I want my work to have the same mix of curiosity, detail, and a little bit of personality.
 
-## where i'm headed
+## Where I'm Headed
 
 **Core focus**  
 Digital forensics & incident response (DFIR), with a growing interest in Windows forensics, evidence acquisition, incident reconstruction, and cybercrime investigations.
@@ -30,7 +30,7 @@ Windows artefacts and host behaviour · evidence handling and integrity · web a
 **Longer-term direction**  
 Build a strong technical foundation in DFIR and pursue advanced study in digital forensics.
 
-## how i like to work
+## How I Like To Work
 
 - **Evidence before assumptions.** Separate what the artefact shows from what I think it means.
 - **Understand the mechanism.** I want to know why something works or fails, not just which tool produced the output.
@@ -38,9 +38,9 @@ Build a strong technical foundation in DFIR and pursue advanced study in digital
 - **Keep it reproducible.** Record the steps, preserve the source, verify what can be verified.
 - **Stay curious.** If something doesn't make sense, that's usually where I want to look next.
 
-## the kit i'm learning with
+## What I'm Learning With
 
-These are areas and technologies I've studied, used in coursework, or am actively exploring. Not a claim of mastery; the list will grow as I build.
+These are areas and technologies I've studied in coursework or am currently exploring. I'll keep updating this as I gain practical experience.
 
 | Layer | Current learning map |
 |---|---|
@@ -50,27 +50,24 @@ These are areas and technologies I've studied, used in coursework, or am activel
 | **Environment & build** | Windows · Linux · VirtualBox · Docker · Git · GitHub · Flask · Node.js / Express · MySQL |
 | **Evidence & controls** | SHA-256 · Chain of custody · Log analysis · Access control · RBAC · Session security · HTTP/API workflows |
 
-## little signs of life
+## GitHub Activity
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Boogie-Spyy&show_icons=true&hide_border=true&bg_color=203D30&title_color=F0EBDD&text_color=A8B39A&icon_color=B99A61&ring_color=B99A61&include_all_commits=true" alt="GitHub statistics" />
-  <img height="150" src="https://streak-stats.demolab.com?user=Boogie-Spyy&hide_border=true&background=203D30&ring=B99A61&fire=612F3D&currStreakLabel=F0EBDD&sideLabels=A8B39A&currStreakNum=F0EBDD&sideNums=F0EBDD&dates=A8B39A" alt="GitHub contribution streak" />
+  <p><b>My contribution calendar lives right below this profile.</b></p>
+  <p><sub>Keeping this section native to GitHub instead of relying on third-party stats cards that can go stale, fail to load, or report misleading totals.</sub></p>
+  <a href="https://github.com/Boogie-Spyy?tab=overview">View GitHub Activity</a>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Boogie-Spyy&bg_color=203D30&color=F0EBDD&line=B99A61&point=A8B39A&area=true&hide_border=true" width="96%" alt="Contribution activity graph" />
-</div>
-
-<div align="center">
-  <h3>take a break. the cat has a side quest.</h3>
+  <h3>Take A Break. The Cat Has A Side Quest.</h3>
   <a href="https://boogie-spyy.github.io/Boogie-Spyy/game/">
     <img src="assets/game-card.svg" width="88%" alt="Play The Midnight Paw, a tiny cat-catching game" />
   </a>
-  <p><sub>arrow keys / WASD to move · catch the golden moths · don't let the yarn roll away</sub></p>
+  <p><sub>Arrow Keys / WASD To Move · Catch The Golden Moths · Beat Your Best Score</sub></p>
 </div>
 
 ---
 
 <div align="center">
-  <sub>forest green, late-night tabs, one orange supervisor.</sub>
+  <sub>Forest Green · Late-Night Tabs · One Orange Supervisor.</sub>
 </div>
