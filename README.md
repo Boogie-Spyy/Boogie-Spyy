@@ -1,88 +1,76 @@
-<!--
-A quieter kind of technical portfolio.
-Palette: forest #203D30 · olive #74764A · sage #A8B39A · ivory #F0EBDD · gold #B99A61 · wine #612F3D
--->
-
 <div align="center">
-  <img src="assets/header.svg" alt="A field-notes inspired forest-green banner with botanical linework and a small ginger cat" width="100%" />
-</div>
-
-<div align="center">
-  <sub>AYESHA WAJID &nbsp;·&nbsp; CYBERSECURITY / DIGITAL FORENSICS</sub>
-  <h1>Looking closer. Following the evidence.</h1>
-  <p>I'm interested in the parts of a system that don't tell their story at first glance: traces, timelines, behaviour, inconsistencies, and the small details that change an investigation.</p>
-  <p><a href="https://github.com/Boogie-Spyy">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/Boogie-Spyy?tab=repositories">Selected work</a></p>
+  <img src="assets/loaf-cat.svg" width="170" alt="A little animated orange cat" />
+  <h1>hey, i'm ayesha.</h1>
+  <p><b>cybersecurity student · future digital forensics investigator · professional cat appreciator</b></p>
+  <p>
+    <a href="https://github.com/Boogie-Spyy?tab=repositories">the things i'm building</a>
+    &nbsp;✦&nbsp;
+    <a href="https://github.com/Boogie-Spyy/Boogie-Spyy/tree/main/game">play the tiny cat game</a>
+  </p>
 </div>
 
 ---
 
-### What holds my attention
+## a little about me
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I'm in my final year of a **BS in Cybersecurity at Air University**. Right now, I'm learning by taking systems apart (carefully), building small security projects, testing how applications fail, and figuring out how digital evidence can tell us what happened.
 
-**Digital forensics & incident response**
+I'm drawn to the investigative side of technology: digital forensics, incident response, Windows internals, cybercrime investigation, and the human decisions hidden behind technical events.
 
-Windows artefacts, acquisition, evidence integrity, event reconstruction, timelines, and the question of what can actually be established from the evidence.
+Outside the technical side: cats are non-negotiable. I like Marvel, spy and detective stories, clever world-building, and things with a strong visual identity. I want my work to have the same mix of curiosity, detail, and a little bit of personality.
 
-</td>
-<td width="50%" valign="top">
+## where i'm headed
 
-**Security engineering**
+**Core focus**  
+Digital forensics & incident response (DFIR), with a growing interest in Windows forensics, evidence acquisition, incident reconstruction, and cybercrime investigations.
 
-Web application security, access control, exploit paths, defensive design, and understanding how small weaknesses combine into larger failures.
+**What I'm exploring now**  
+Windows artefacts and host behaviour · evidence handling and integrity · web application security · network security · monitoring and detection · investigation workflows.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Longer-term direction**  
+Build a strong technical foundation in DFIR and pursue advanced study in digital forensics.
 
-**Investigation as a method**
+## how i like to work
 
-Preserving the original, documenting each move, testing assumptions, and separating what is observed from what is inferred.
+- **Evidence before assumptions.** Separate what the artefact shows from what I think it means.
+- **Understand the mechanism.** I want to know why something works or fails, not just which tool produced the output.
+- **Follow the chain.** A single alert or bug is a clue; context and relationships make it useful.
+- **Keep it reproducible.** Record the steps, preserve the source, verify what can be verified.
+- **Stay curious.** If something doesn't make sense, that's usually where I want to look next.
 
-</td>
-<td width="50%" valign="top">
+## the kit i'm learning with
 
-**The things beside the work**
+These are areas and technologies I've studied, used in coursework, or am actively exploring. Not a claim of mastery; the list will grow as I build.
 
-Old buildings, history, detective fiction, cinematic universes, visual details, and the occasional extremely specific rabbit hole.
+| Layer | Current learning map |
+|---|---|
+| **Languages & scripting** | Python · JavaScript · PowerShell · SQL · Bash |
+| **Security domains** | Digital forensics · DFIR · Windows security · Web application security · Network security · SIEM & monitoring |
+| **Tools & analysis** | Autopsy · FTK Imager · Volatility · Wireshark · Burp Suite · Nmap · Metasploit · Sysmon · Wazuh · CAPE |
+| **Environment & build** | Windows · Linux · VirtualBox · Docker · Git · GitHub · Flask · Node.js / Express · MySQL |
+| **Evidence & controls** | SHA-256 · Chain of custody · Log analysis · Access control · RBAC · Session security · HTTP/API workflows |
 
-</td>
-</tr>
-</table>
+## little signs of life
 
-### On the desk
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Boogie-Spyy&show_icons=true&hide_border=true&bg_color=203D30&title_color=F0EBDD&text_color=A8B39A&icon_color=B99A61&ring_color=B99A61&include_all_commits=true" alt="GitHub statistics" />
+  <img height="150" src="https://streak-stats.demolab.com?user=Boogie-Spyy&hide_border=true&background=203D30&ring=B99A61&fire=612F3D&currStreakLabel=F0EBDD&sideLabels=A8B39A&currStreakNum=F0EBDD&sideNums=F0EBDD&dates=A8B39A" alt="GitHub contribution streak" />
+</div>
 
-**SYBIL** · Windows DFIR pipeline  
-A developing project exploring host-side acquisition, evidence transfer, integrity verification, and the path from incident signal to collected artefact. The current repository documents the acquisition stage; the wider pipeline is still being built.
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Boogie-Spyy&bg_color=203D30&color=F0EBDD&line=B99A61&point=A8B39A&area=true&hide_border=true" width="96%" alt="Contribution activity graph" />
+</div>
 
-**RESEAT** · Secondary digital ticket marketplace  
-A team-built web application used to study security flaws, exploit chains, and remediation. My work centres on architecture, access control, ownership transfer, wallet integrity, and the hardening/reporting side.
-
-**More work**  
-I prefer to show the actual implementation, test evidence, design decisions, and limitations rather than turn a repository into a list of impressive-sounding claims.
-
----
-
-### Tools that appear in my work
-
-`Windows internals` · `Autopsy` · `FTK Imager` · `Volatility` · `Sysmon` · `Wazuh` · `Wireshark` · `Burp Suite` · `Nmap` · `Python` · `PowerShell` · `MySQL` · `Node.js / Express`
-
-I use tools in context, not as a substitute for understanding what they collect, what they miss, and how their output should be interpreted.
-
-### A few working principles
-
-- Preserve first. Analyse a copy.
-- Hashes help establish integrity; they do not, by themselves, prove authenticity or explain an event.
-- A timeline is a hypothesis until its sources and assumptions are checked.
-- A vulnerability matters most when its impact and path are demonstrated clearly.
-- Document uncertainty. Don't quietly turn it into a fact.
+<div align="center">
+  <h3>take a break. the cat has a side quest.</h3>
+  <a href="https://boogie-spyy.github.io/Boogie-Spyy/game/">
+    <img src="assets/game-card.svg" width="88%" alt="Play The Midnight Paw, a tiny cat-catching game" />
+  </a>
+  <p><sub>arrow keys / WASD to move · catch the golden moths · don't let the yarn roll away</sub></p>
+</div>
 
 ---
 
 <div align="center">
-  <sub>Currently learning, building, testing, revising.</sub><br/>
-  <sub>Made with a little forest green, a little gold, and an orange cat who supervises nothing.</sub>
+  <sub>forest green, late-night tabs, one orange supervisor.</sub>
 </div>
