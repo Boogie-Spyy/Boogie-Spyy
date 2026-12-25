@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" role="img" aria-labelledby="t d">
+<title id="t">Orange loaf cat</title><desc id="d">A little orange cat blinks, bobs gently and swishes its tail.</desc>
+<defs>
+ <linearGradient id="fur" x2="0" y2="1"><stop stop-color="#E6A15D"/><stop offset="1" stop-color="#B96535"/></linearGradient>
+ <style>
+ .bob{animation:bob 2.8s ease-in-out infinite;transform-origin:110px 115px}
+ .tail{animation:tail 2.1s ease-in-out infinite;transform-origin:163px 124px}
+ .blink{animation:blink 4.2s infinite;transform-origin:center}
+ @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+ @keyframes tail{0%,100%{transform:rotate(0)}50%{transform:rotate(13deg)}}
+ @keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.12)}}
+ @media(prefers-reduced-motion:reduce){.bob,.tail,.blink{animation:none}}
+ </style>
+</defs>
+<ellipse cx="110" cy="158" rx="70" ry="10" fill="#203D30" opacity=".13"/>
+<g class="bob">
+ <path d="M154 126 Q201 127 190 91 Q184 74 171 87 Q190 97 174 108 Q164 114 151 108" fill="none" stroke="#C87943" stroke-width="13" stroke-linecap="round" class="tail"/>
+ <ellipse cx="108" cy="122" rx="63" ry="34" fill="url(#fur)"/>
+ <path d="M62 95 L66 40 Q68 28 80 39 L102 57 Q118 51 135 58 L157 38 Q168 31 169 45 L166 101Z" fill="url(#fur)"/>
+ <path d="M77 47 L80 69 L96 60Z M148 47 L144 69 L130 61Z" fill="#612F3D" opacity=".65"/>
+ <ellipse cx="91" cy="82" rx="5" ry="7" fill="#203D30" class="blink"/>
+ <ellipse cx="140" cy="82" rx="5" ry="7" fill="#203D30" class="blink"/>
+ <path d="M110 93 q7 -7 14 0 q-7 8 -14 0" fill="#612F3D"/>
+ <path d="M117 101 q-8 10 -16 0 M117 101 q8 10 16 0" fill="none" stroke="#612F3D" stroke-width="2" stroke-linecap="round"/>
+ <path d="M82 96 L50 91 M82 102 L49 105 M147 96 L178 91 M147 102 L180 106" stroke="#F0EBDD" stroke-width="1.6" opacity=".8"/>
+ <path d="M84 132 q8 7 16 0 M126 132 q8 7 16 0" stroke="#F0EBDD" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+</g>
+<g fill="#B99A61"><path d="M31 46 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/><circle cx="187" cy="39" r="3"/><circle cx="42" cy="125" r="2"/></g>
+</svg>
